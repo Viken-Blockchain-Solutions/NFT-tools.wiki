@@ -1,5 +1,3 @@
-# NFT Collection Management Platform
-<br />
 <br />
 <p align="center">
   <img src="https://user-images.githubusercontent.com/41997352/236561800-7d726001-4a7e-4c8d-be8a-8e8331b3563b.png" width="50%" />
