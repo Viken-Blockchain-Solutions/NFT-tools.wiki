@@ -11,7 +11,7 @@ Welcome to the **VBS NFT Tools** Wiki! This Wiki serves as the central knowledge
 
 <br />
 
-## What to Expect
+## 🔦 What to Expect
 
 In this Wiki, you'll find comprehensive documentation covering various aspects of the VBS NFT Tools project, including:
 
@@ -26,15 +26,15 @@ We aim to provide you with all the information you need to understand, use, and 
 
 <br />
 
-## Content Overview
+## 🗄️ Content Overview
 
 | Page Title                                    | Description                                                                                   | Link                                                                                       |
 |-----------------------------------------------|-----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| NFT Collection Management Platform PRD        | A detailed Product Requirements Document for the NFT Collection Management Platform           | [View PRD](https://github.com/your_username/VBS-NFT-Tools/wiki/NFT-Collection-Management-Platform-PRD) |
+| NFT Collection Management Platform PRD        | A detailed Product Requirements Document for the NFT Collection Management Platform           | [View PRD](https://github.com/Viken-Blockchain-Solutions/NFT-tools/wiki/NFT-Collection-Management-Platform-PRD.) |
 
 
 <br />
 
----
-_Last updated on: `2023-05-05` by [Dadogg80](https://github.com/dadogg80)_
+## 📑 Contributions
 
+Author: _[Dadogg80](https://github.com/dadogg80)_
